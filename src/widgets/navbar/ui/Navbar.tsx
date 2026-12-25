@@ -1,5 +1,5 @@
 import { MenuLink } from './MenuLink';
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { BurgerMenuButton } from './BurgerMenuButton';
 import { Link, useLocation } from 'react-router';
 import { ROUTES } from '@/constants';
@@ -14,9 +14,11 @@ export function Navbar({ menuLinks }: INavBarProps) {
 
   const location = useLocation();
 
-  useEffect(() => {
+  const [prevLocation, setPrevLocation] = useState(location);
+  if (location !== prevLocation) {
+    setPrevLocation(location);
     setIsMobileMenuOpen(false);
-  }, [location]);
+  }
 
   return (
     <nav className="fixed w-full z-100 bg-white border-b border-neutral-200 dark:bg-neutral-800 dark:border-neutral-700">

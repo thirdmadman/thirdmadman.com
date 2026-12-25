@@ -22,7 +22,7 @@ export default tseslint.config(
   tseslint.configs.stylisticTypeChecked,
   reactPlugin.configs.flat.recommended,
   reactPlugin.configs.flat['jsx-runtime'],
-  reactHooks.configs['recommended-latest'],
+  reactHooks.configs.flat['recommended-latest'],
   reactRefresh.configs.vite,
   jsxA11y.flatConfigs.strict,
   // needs to be at the bottom to override any other rules

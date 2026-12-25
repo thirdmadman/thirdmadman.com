@@ -1,4 +1,18 @@
 
+.fade-in-on-mount {
+  animation: fade-in-on-mount 0.8s ease-out;
+}
+
+@keyframes fade-in-on-mount {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
 .section-logo {
   &::after {
     content: '';
